@@ -12,9 +12,10 @@ fi
 
 CURRENT=$(git branch --show-current)
 case "$CURRENT" in
-  feature/*)  BASE="develop" ;;
-  develop)    BASE="master" ;;
-  *)          BASE=$(gh pr view --json baseRefName -q .baseRefName 2>/dev/null || echo "develop") ;;
+  feature/*)           BASE="develop" ;;
+  release/*|hotfix/*)  BASE="main" ;;
+  develop)             BASE="main" ;;
+  *)                   BASE=$(gh pr view --json baseRefName -q .baseRefName 2>/dev/null || echo "develop") ;;
 esac
 
 ARGS=(gh pr create --title "$TITLE" --body-file "$BODY_FILE" --base "$BASE")

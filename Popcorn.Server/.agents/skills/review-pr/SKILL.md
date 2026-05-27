@@ -102,7 +102,7 @@ gh api "repos/$REPO/pulls/$PR_NUMBER/comments/<comment_id>/replies" \
 <reply_body>
 EOF
 ```
-For reply body templates, read `references/reply-formats.md`.
+For reply body templates, read `.agents/skills/review-pr/references/reply-formats.md`.
 
 ## Step 6 — Cleanup
 
