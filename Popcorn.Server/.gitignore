@@ -25,6 +25,7 @@ packages/
 # OS
 .DS_Store
 Thumbs.db
+*.stackdump
 
 # Secrets
 appsettings.*.json
