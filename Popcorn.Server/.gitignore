@@ -1,0 +1,31 @@
+# Build output
+bin/
+obj/
+
+# .NET user/local settings
+*.user
+*.suo
+*.userprefs
+launchSettings.json
+
+# NuGet
+*.nupkg
+.nuget/
+packages/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+*.vssscc
+*.vspscc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+appsettings.*.json
+!appsettings.json
